@@ -21,25 +21,25 @@ periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no s
 
 Escenario de Rendimiento
 
-El sistema deberá facilitar un mínimo de información al mes, con la finalidad de que los usuarios no dejen de utilizar el portal por inanición. 
+EL sistema debe prestar los servicios de forma optima, respondiendo fluidamente al uso por parte del pubico 
 
-	1. Fuente: Actualización de la información
-	2. Estímulo: Actividad en la pagina web
-	3. Entorno: Explotación
-	4. Artefacto: Pagina web
-	5. Respuesta: Se incrementa el numero de visitas e interacción en la página 
-	6. Medida de la Respuesta: numero de visitas a la pagina
+	1. Fuente: Usuarios
+	2. Estímulo: Uso de funcionalidades en tiempo real
+	3. Entorno: Prueba de estrés
+	4. Artefacto: Sistema
+	5. Respuesta: El sistema se comporta de forma natural y fluida 
+	6. Medida de la Respuesta: La información transmita en tiempo real debe ser consistente
 
 Escenario de Autenticación
 
-El sistema deberá impedir, en la medida de todo lo posible , los fallos de seguridad como intrusos que puedan acceder a la pagina web haciéndose pasar por usuarios con determinados permisos dentro de esta, o el acceso a los datos, pudiendo modificarlos, borrarlos o extraerlos.
+Los usuarios registrados podrán validar su identidad y disfrutar de los beneficios de su registro en la plataforma. No se verá vulnerada su identidad ni sus datos, siendo estos protegidos en la medida de lo posible por la plataforma.
 
-	1. Fuente: Acceso a la información privada o intrusión 
-	2. Estímulo: Restringir acceso a datos 
-	3. Entorno: Explotación
+	1. Fuente: Ciber atacante
+	2. Estímulo: Intento de suplantación
+	3. Entorno: Pen-testing
 	4. Artefacto: Pagina web, servidor y base de datos
-	5. Respuesta: Acceso mediante claves seguras
-	6. Medida de la Respuesta: numero de intrusiones y acceso a datos de forma ilícita:0
+	5. Respuesta: Acceso denegado por credenciales incorrectas
+	6. Medida de la Respuesta: El número de cuentas vulneradas debe ser cero
 
 
 Escenario de Adaptabilidad
@@ -55,14 +55,14 @@ La pagina web deberá ser visible desde cualquier tipo de explorador de internet
 
 Escenario de Usabilidad:
 	
-“Usuarios novatos usan por primera vez el sistema”
+Los usuarios tienen una experiencia cómoda al interactuar y navegar por los distintos topicos o artículos de la plataforma. 
 
 	1. Fuente: Usuario
-	2. Estímulo: Usar el sistema
-	3. Entorno: Sistema finalizado y operativo
+	2. Estímulo: Uso el sistema
+	3. Entorno: Sistema en entorno productivo
 	4. Artefacto: Sistema
 	5. Respuesta: El sistema presentará un estructura simple y fácil de utilizar
-	6. Medida de la Respuesta: El usuario debe aprender a utilizar el sistema en el menor tiempo posible
+	6. Medida de la Respuesta: El sistema debe responder satisfactoriamente a las pruebas de Time Based User Tasks y User Observation with Tasks.
 
 Escenario de Autorización:
 	
