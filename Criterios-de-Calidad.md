@@ -13,11 +13,11 @@ El sistema deberá diseñarse de forma que aunque en un inicio el número de usu
 periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no se vea afectado.
 
 	1. Fuente: incremento de usuarios
-	2. Estímulo: gran número de peticiones de logeo o de datos
+	2. Estímulo: gran número de visitas o de tráfico
 	3. Entorno: Explotación
-	4. Artefacto: Servidor central, base de datos
+	4. Artefacto: Servidor Backend, base de datos
 	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
-	6. Medida de la Respuesta: tiempo de logeo de los usuarios, número de peticiones denegadas:0
+	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos, número de peticiones denegadas:0
 
 Escenario de Rendimiento
 
