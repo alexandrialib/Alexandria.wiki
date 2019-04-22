@@ -17,7 +17,7 @@ periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no s
 	3. Entorno: Explotación
 	4. Artefacto: Servidor Backend, base de datos
 	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
-	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos, número de peticiones denegadas:0
+	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos, número de peticiones denegadas por debajo del 5%
 
 Escenario de Rendimiento
 
