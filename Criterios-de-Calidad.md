@@ -7,11 +7,11 @@ Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 	5. Respuesta: actividad que ocurre luego de la llegada del estímulo.
 	6. Medida de la Respuesta: criterio para testear el requerimiento.
 
-Escenario de extensibilidad:
+Escenario de Escalabilidad:
 	
-“Se desean agregar nuevas funcionalidades al producto”
+“”
 
-	1. Fuente: 
+	1. Fuente: Usuarios de la aplicación
 	2. Estímulo:
 	3. Entorno:
 	4. Artefacto:
@@ -40,16 +40,6 @@ El sistema deberá impedir, en la medida de todo lo posible , los fallos de segu
 	5. Respuesta: Acceso mediante claves seguras
 	6. Medida de la Respuesta: numero de intrusiones y acceso a datos de forma ilícita:0
 
-Escenario de Confiabilidad
-
-La pagina web deberá proteger que los equipos de los usuarios queden infectados con virus al acceder a la pagina web, protegiéndolos de cross site scripting o que los datos descargables contengan algún tipo de software malicioso.
-
-	1. Fuente: Equipos de los usuarios
-	2. Estímulo: Acceso a la pagina o descarga de datos
-	3. Entorno: Explotación
-	4. Artefacto: Pagina web
-	5. Respuesta: Aumento de la seguridad de la pagina web
-	6. Medida de la Respuesta: numero de reportes sobre malware:0
 
 Escenario de Adaptabilidad
 
