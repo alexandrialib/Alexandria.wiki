@@ -81,11 +81,11 @@ Los usuarios tienen una experiencia cómoda al interactuar y navegar por los dis
 
 Escenario de Disponibilidad:
 	
-El sistema deberá facilitar una alta disponibilidad, el portal será accesible el 90% del tiempo, en alguna de esas ocasiones la página no será visible y en otras el servicio será denegado al usuario, pidiéndole que trate de acceder más tarde.
+El sistema deberá facilitar una alta disponibilidad, el portal será accesible el 90% del tiempo, en alguna de esas ocasiones el servicio será denegado al usuario, pidiéndole que trate de acceder más tarde (fallar con gracia).
 
 	1. Fuente: Interacción de los usuarios
 	2. Estímulo: Interación en la página
 	3. Entorno: Explotación
 	4. Artefacto: Sistema
-	5. Respuesta: Visualización e interacción con el portal o denegación de servicio
-	6. Medida de la Respuesta: Tratar de denegar el servicio del Sistema el menor tiempo posible.
+	5. Respuesta: Recurso solicitado o aviso satisfactorio de error
+	6. Medida de la Respuesta: El sistema no muestra errores no planeados o madejados al usuario
