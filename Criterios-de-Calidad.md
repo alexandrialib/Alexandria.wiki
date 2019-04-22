@@ -7,16 +7,17 @@ Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 	5. Respuesta: actividad que ocurre luego de la llegada del estímulo.
 	6. Medida de la Respuesta: criterio para testear el requerimiento.
 
-Escenario de Escalabilidad:
-	
-“”
+Escenario de Escalabilidad
 
-	1. Fuente: Usuarios de la aplicación
-	2. Estímulo:
-	3. Entorno:
-	4. Artefacto:
-	5. Respuesta:
-	6. Medida de la Respuesta:
+El sistema deberá diseñarse de forma que aunque en un inicio el número de usuarios sea bajo, si en un
+periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no se vea afectado.
+
+	1. Fuente: incremento de usuarios
+	2. Estímulo: gran número de peticiones de logeo o de datos
+	3. Entorno: Explotación
+	4. Artefacto: Servidor central, base de datos
+	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
+	6. Medida de la Respuesta: tiempo de logeo de los usuarios, número de peticiones denegadas:0
 
 Escenario de Rendimiento
 
@@ -84,15 +85,3 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 	4. Artefacto: Sistema
 	5. Respuesta: Visualización e interacción con el portal o denegación de servicio
 	6. Medida de la Respuesta: Tratar de denegar el servicio del Sistema el menor tiempo posible.
-
-Escenario de Escalabilidad
-
-El sistema deberá diseñarse de forma que aunque en un inicio el número de usuarios sea bajo, si en un
-periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no se vea afectado.
-
-	1. Fuente: incremento de usuarios
-	2. Estímulo: gran número de peticiones de logeo o de datos
-	3. Entorno: Explotación
-	4. Artefacto: Servidor central, base de datos
-	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
-	6. Medida de la Respuesta: tiempo de logeo de los usuarios, número de peticiones denegadas:0
