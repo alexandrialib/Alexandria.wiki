@@ -28,7 +28,6 @@ El sistema deberá facilitar un mínimo de información al mes, con la finalidad
 	4. Artefacto: Pagina web
 	5. Respuesta: Se incrementa el numero de visitas e interacción en la página 
 	6. Medida de la Respuesta: numero de visitas a la pagina
-	7. Atributo de calidad afectado: AT03
 
 Escenario de Autenticación
 
@@ -40,7 +39,6 @@ El sistema deberá impedir, en la medida de todo lo posible , los fallos de segu
 	4. Artefacto: Pagina web, servidor y base de datos
 	5. Respuesta: Acceso mediante claves seguras
 	6. Medida de la Respuesta: numero de intrusiones y acceso a datos de forma ilícita:0
-	7. Atributo de calidad afectado: AT05
 
 Escenario de Confiabilidad
 
@@ -52,7 +50,6 @@ La pagina web deberá proteger que los equipos de los usuarios queden infectados
 	4. Artefacto: Pagina web
 	5. Respuesta: Aumento de la seguridad de la pagina web
 	6. Medida de la Respuesta: numero de reportes sobre malware:0
-	7. Atributo de calidad afectado: AT06
 
 Escenario de Adaptabilidad
 
@@ -64,7 +61,6 @@ La pagina web deberá ser visible desde cualquier tipo de explorador de internet
 	4. Artefacto: Pagina web
 	5. Respuesta: Debe visualizarse todo el contenido desde distintos exploradores
 	6. Medida de la Respuesta: Debe estar probado en diferentes exploradores
-	7. Atributo de calidad afectado: AT08
 
 Escenario de Usabilidad:
 	
@@ -76,7 +72,6 @@ Escenario de Usabilidad:
 	4. Artefacto: Sistema
 	5. Respuesta: El sistema presentará un estructura simple y fácil de utilizar
 	6. Medida de la Respuesta: El usuario debe aprender a utilizar el sistema en el menor tiempo posible
-	7. Atributo de calidad afectado: AT09
 
 Escenario de Autorización:
 	
@@ -88,7 +83,6 @@ Escenario de Autorización:
 	4. Artefacto: Base de datos
 	5. Respuesta: El sistema negará dicha operación indicando el motivo
 	6. Medida de la Respuesta: El usuario no debe de haber podido realizar los cambios que quería efectuar
-	7. Atributo de calidad afectado: AT10
 
 Escenario de Disponibilidad:
 	
@@ -100,7 +94,6 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 	4. Artefacto: Sistema
 	5. Respuesta: Visualización e interacción con el portal o denegación de servicio
 	6. Medida de la Respuesta: Tratar de denegar el servicio del Sistema el menor tiempo posible.
-	7. Atributo de calidad afectado: AT12
 
 Escenario de Escalabilidad
 
@@ -113,4 +106,3 @@ periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no s
 	4. Artefacto: Servidor central, base de datos
 	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
 	6. Medida de la Respuesta: tiempo de logeo de los usuarios, número de peticiones denegadas:0
-	7. Atributo de calidad afectado: Escalabilidad
