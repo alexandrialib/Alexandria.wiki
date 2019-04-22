@@ -88,4 +88,4 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 	3. Entorno: Explotación
 	4. Artefacto: Sistema
 	5. Respuesta: Recurso solicitado o aviso satisfactorio de error
-	6. Medida de la Respuesta: El sistema no muestra errores no planeados o madejados al usuario
+	6. Medida de la Respuesta: El sistema no muestra errores no planeados o manejados al usuario
