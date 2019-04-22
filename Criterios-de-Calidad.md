@@ -6,19 +6,17 @@ Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 	4. Artefacto: parte del sistema que recibe el estímulo.
 	5. Respuesta: actividad que ocurre luego de la llegada del estímulo.
 	6. Medida de la Respuesta: criterio para testear el requerimiento.
-	7. Atributo de calidad afectado: Atributo de calidad relacionado con el escenario
 
 Escenario de extensibilidad:
 	
-“El contratista desea hacer unas modificaciones en el sistema antes de su versión final”
+“Se desean agregar nuevas funcionalidades al producto”
 
-	1. Fuente: Contratista
-	2. Estímulo: Modificaciones en el proyecto
-	3. Entorno: Sistema casi finalizado (aun en tiempo de diseño)
-	4. Artefacto: Código
-	5. Respuesta: Cambios realizados sin excesiva dificultad y sin efectos secundarios
-	6. Medida de la Respuesta: Los cambios deben hacerse en el menor tiempo posible
-	7. Atributo de calidad afectado: AT01
+	1. Fuente: 
+	2. Estímulo:
+	3. Entorno:
+	4. Artefacto:
+	5. Respuesta:
+	6. Medida de la Respuesta:
 
 Escenario de Rendimiento
 
