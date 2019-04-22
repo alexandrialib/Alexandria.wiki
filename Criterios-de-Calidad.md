@@ -19,6 +19,7 @@ periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no s
 	5. Respuesta: Se incrementa la capacidad de proceso del servidor y la base de datos
 	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos, número de peticiones denegadas por debajo del 5%
 
+
 Escenario de Rendimiento
 
 EL sistema debe prestar los servicios de forma optima, respondiendo fluidamente al uso por parte del pubico 
@@ -29,6 +30,7 @@ EL sistema debe prestar los servicios de forma optima, respondiendo fluidamente 
 	4. Artefacto: Sistema
 	5. Respuesta: El sistema se comporta de forma natural y fluida 
 	6. Medida de la Respuesta: La información transmita en tiempo real debe ser consistente
+
 
 Escenario de Autenticación
 
@@ -42,16 +44,28 @@ Los usuarios registrados podrán validar su identidad y disfrutar de los benefic
 	6. Medida de la Respuesta: El número de cuentas vulneradas debe ser cero
 
 
+Escenario de Autorización:
+	
+Los usuarios no pueden acceder a funcionalidades restringidas para sus roles o perfiles de usuario
+
+	1. Fuente: Usuarios no privilegiados
+	2. Estímulo: Intentar acceder a funciones no permitidas
+	3. Entorno: Sistema en entorno productivo
+	4. Artefacto: Pagina web y servidor de base de datos
+	5. Respuesta: El sistema negará dicha operación indicando el motivo
+	6. Medida de la Respuesta: El usuario no debe de haber podido realizar las acciones que quería realizar
+
+
 Escenario de Adaptabilidad
 
-La pagina web deberá ser visible desde cualquier tipo de explorador de internet que hay en el mercado.
+La pagina web deberá ser visible desde cualquier tipo de explorador de internet y dispositivo que hay en el mercado.
 
 	1. Fuente: Equipos de los usuarios
 	2. Estímulo: Acceso a la pagina
 	3. Entorno: Explotación
 	4. Artefacto: Pagina web
-	5. Respuesta: Debe visualizarse todo el contenido desde distintos exploradores
-	6. Medida de la Respuesta: Debe estar probado en diferentes exploradores
+	5. Respuesta: Debe visualizarse todo el contenido desde distintos exploradores y equipos
+	6. Medida de la Respuesta: Debe estar probado en diferentes plataformas
 
 Escenario de Usabilidad:
 	
@@ -64,16 +78,6 @@ Los usuarios tienen una experiencia cómoda al interactuar y navegar por los dis
 	5. Respuesta: El sistema presentará un estructura simple y fácil de utilizar
 	6. Medida de la Respuesta: El sistema debe responder satisfactoriamente a las pruebas de Time Based User Tasks y User Observation with Tasks.
 
-Escenario de Autorización:
-	
-“Usuarios no privilegiados intentan modificar la base de datos”
-
-	1. Fuente: Usuarios no privilegiados
-	2. Estímulo: Intentar modificar la base de datos
-	3. Entorno: Sistema finalizado y operativo
-	4. Artefacto: Base de datos
-	5. Respuesta: El sistema negará dicha operación indicando el motivo
-	6. Medida de la Respuesta: El usuario no debe de haber podido realizar los cambios que quería efectuar
 
 Escenario de Disponibilidad:
 	
