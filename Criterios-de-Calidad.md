@@ -8,6 +8,7 @@ Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 	6. Medida de la Respuesta: criterio para testear el requerimiento.
 
 **En el entorno suponemos que el cliente tiene una conexión superior a los 2 Mb**
+
 El sistema deberá diseñarse de forma que aunque en un inicio el número de usuarios sea bajo, si en un
 periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no se vea afectado.
 
@@ -67,6 +68,7 @@ La pagina web deberá ser visible desde cualquier tipo de explorador de Internet
 	6. Medida de la Respuesta: Debe estar probado en diferentes plataformas
 
 Escenario de Disponibilidad:
+
 **Teniendo en cuenta que el Dyno en Heroku, en la versión gratuita, se apaga si no se usa, no se tiene en cuenta el tiempo inmediatamente posterior a un despliegue (10 minutos después)**
 	
 El sistema deberá facilitar una alta disponibilidad, el portal será accesible el 90% del tiempo, en alguna de esas ocasiones el servicio será denegado al usuario, pidiéndole que trate de acceder más tarde (fallar con gracia).
