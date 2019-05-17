@@ -14,16 +14,16 @@ periodo corto de tiempo aumentasen, la disponibilidad y rendimiento de este no s
     1. Fuente: Usuario del sistema, ya sea registrado o anonimo
 	2. Estímulo: Navegar en la aplicación
 	3. Entorno: Aplicación con un trafico normal de maximo 100 usuarios.
-	4. Artefacto: Servidor Backend (API Rest), base de datos
+	4. Artefacto: Servidor Backend (API Rest), base de datos y FrontEnd
 	5. Respuesta: No hay un retardo excesivo a la hora de responder peticiones.
-	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos (menos de 1500 ms), número de peticiones denegadas por debajo del 2.5%
+	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos (menos de 3000 ms), número de peticiones denegadas por debajo del 2.5%
 
 	1. Fuente: Usuario del sistema, ya sea registrado o anonimo
 	2. Estímulo: Navegar en la aplicación
 	3. Entorno: Aplicación con un trafico normal de maximo 100 usuarios tiene un pico de demanda de 150 usuarios navegando a la vez.
 	4. Artefacto: Servidor Backend (API Rest), base de datos
 	5. Respuesta: No hay un retardo excesivo a la hora de responder peticiones.
-	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos (menos de 3000 ms), número de peticiones denegadas por debajo del 5%
+	6. Medida de la Respuesta: tiempo bajo de respuesta a peticiones por recursos (menos de 4000 ms), número de peticiones denegadas por debajo del 5%
 
 El sistema debe prestar los servicios de real time de forma optima, respondiendo fluidamente al uso por parte del púbico 
 
@@ -59,7 +59,7 @@ Los usuarios no pueden acceder a funcionalidades restringidas para sus roles o p
 
     1. Fuente: Usuarios no registrados.
 	2. Estímulo: Usuario intenta utilizar cualquier funcion distinta a ver las categorias ya existentes.
-	3. Entorno: Sistema en entorno de pruebas, simulacion de situacion normal con maximo 100 usuarios a la vez intentando la misma accion.
+	3. Entorno: Simulacion de situacion normal con maximo 100 usuarios a la vez intentando la misma accion.
 	4. Artefacto: API Rest y servidor de base de datos.
 	5. Respuesta: El sistema negará las operación por permiso denegado.
 	6. Medida de la Respuesta: Los usuarios obtienen un error 401 por no permiso denegado, ninguna peticion es aceptada.
@@ -74,12 +74,12 @@ Los usuarios no pueden acceder a funcionalidades restringidas para sus roles o p
 
 Escenario de Adaptabilidad
 
-La pagina web deberá ser visible desde cualquier tipo de explorador de Internet y dispositivo que hay en el mercado.
+La pagina web deberá ser visible desde cualquier tipo de explorador de Internet curbiertos por el framework **ReactJS** y que soporten **SSE** y dispositivo que hay en el mercado.
 
 	1. Fuente: Equipos de los usuarios
 	2. Estímulo: Acceso a la pagina
 	3. Entorno: Aplicación en entorno productivo (despliegue)
-	4. Artefacto: Pagina web
+	4. Artefacto: Frontend (Navegador de articulos, Editor de articulos, Sesion en RealTime)
 	5. Respuesta: Debe visualizarse todo el contenido desde distintos exploradores y equipos
 	6. Medida de la Respuesta: Debe estar probado en diferentes plataformas
 
